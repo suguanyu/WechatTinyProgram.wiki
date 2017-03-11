@@ -1,6 +1,8 @@
 ## 1. Using a configuration file with the service builder
 Create a new aws file
 
+***
+
 <?php
 return array(
     // Bootstrap the configuration file with AWS specific features
@@ -21,6 +23,8 @@ return array(
     )
 );
 ?>
+***
+
 
 ## 2. Include configure file to use aws
 include config.php in your cdoe
