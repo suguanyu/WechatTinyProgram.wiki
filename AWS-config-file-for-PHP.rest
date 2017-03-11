@@ -27,3 +27,4 @@ return array(
 use Aws\Common\Aws;
 // Create the AWS service builder, providing the path to the config file
 $aws = Aws::factory('/path/to/custom/config.php');
+
