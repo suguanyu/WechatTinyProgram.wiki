@@ -2,7 +2,6 @@
 Create a new aws file
 
 ***
-
 <?php
 return array(
     // Bootstrap the configuration file with AWS specific features
@@ -29,11 +28,11 @@ return array(
 ## 2. Include configure file to use aws
 include config.php in your cdoe
 ***
-
+```php
 <?php
 use Aws\Common\Aws;
 // Create the AWS service builder, providing the path to the config file
 $aws = Aws::factory('/path/to/custom/config.php');
 ?>
-
+```
 ***
