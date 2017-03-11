@@ -23,13 +23,13 @@ return array(
 ?>
 
 ## 2. Include configure file to use aws
-<?php
-use Aws\Common\Aws;
-// Create the AWS service builder, providing the path to the config file
-$aws = Aws::factory('/path/to/custom/config.php');
+include config.php in your cdoe
+***
 
 <?php
 use Aws\Common\Aws;
 // Create the AWS service builder, providing the path to the config file
 $aws = Aws::factory('/path/to/custom/config.php');
+?>
 
+***
