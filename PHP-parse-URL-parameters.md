@@ -1,10 +1,10 @@
 ### 1. Get full URL of current page:
-***php
+```php
 $actual_link = (isset($_SERVER['HTTPS']) ? "https" : "http") . "://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
-***
+```
 
 * typical PHP codes:
-***php
+```php
 $_SERVER["DOCUMENT_ROOT"] === /home/user/public_html
 $_SERVER["SERVER_ADDR"]   === 143.34.112.23
 $_SERVER['HTTP_HOST']     === example.com (or with WWW)
@@ -23,12 +23,19 @@ $_SERVER["PHP_SELF"]       === /parentfile.php
 $_SERVER["REQUEST_URI"]    === /parentfile.php?abc
 $_SERVER["SCRIPT_FILENAME"]=== /home/user/public_html/parentfile.php
 str_replace($_SERVER["DOCUMENT_ROOT"],'', str_replace('\\','/',__FILE__ ) )  === /folder1/folder2/yourfile.php
-***
+```
 
 ### 2. Parse URL parameters
-
-***php
+2.1 parse with parse_str
+```php
 $query_str = parse_url($url, PHP_URL_QUERY);
 parse_str($query_str, $query_params);
 print_r($query_params);
-***
+```
+
+2.2 parse with _GET
+```php
+if (isset($_GET['email'])) {
+    echo $_GET['email'];
+}
+```
