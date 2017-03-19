@@ -7,3 +7,5 @@ Pass the PEM file to SSH using the rave parameter, the CMD template we can use i
 ```code
 rsync -rave "ssh -i /path/to/EC2_KEY.pem" /path/to/local/files/* EC2_USER@EC2_INSTANCE:/path/to/remote/files
 ```
+
+**Note that** , in the "ssh -i /path/to/EC2_KEY.pem", you should use the absolute path and don't use "~" replace the home path.
