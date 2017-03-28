@@ -1,4 +1,4 @@
-Index vs. Type
+### Index vs. Type
 
   
 Who has never wondered whether new data should be put into a new type of an existing index, or into a new index? This is a recurring question for new users, that can’t be answered without understanding how both are implemented.
