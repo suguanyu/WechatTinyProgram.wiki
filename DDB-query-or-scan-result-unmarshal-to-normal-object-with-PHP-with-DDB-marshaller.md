@@ -1,4 +1,6 @@
-DynamoDB JSON and Array Marshaling for PHP
+API: http://docs.aws.amazon.com/aws-sdk-php/v2/api/class-Aws.DynamoDb.Marshaler.html#_unmarshalValue
+
+## DynamoDB JSON and Array Marshaling for PHP
 by Jeremy Lindblom | on 03 FEB 2015 | in PHP | Permalink |  Comments
 Back in October of 2014, Amazon DynamoDB added support for new data types, including the map (M) and list (L) types. These new types, along with some API updates, make it possible to store more complex, multilevel data, and use DynamoDB for document storage.
 
