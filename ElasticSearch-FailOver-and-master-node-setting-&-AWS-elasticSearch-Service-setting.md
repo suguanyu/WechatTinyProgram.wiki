@@ -22,3 +22,9 @@ This setting should be set to a quorum of master-eligible nodes:
 In other words, if there are three master-eligible nodes, then minimum master nodes should be set to (3 / 2) + 1 or 2:
 
 discovery.zen.minimum_master_nodes: 2 
+
+## AWS elasticSearch Service setting
+For Dedicated master instance count, choose the number of instances for the dedicated master node.
+We recommend choosing an odd number of instances to avoid potential Amazon ES issues, such as the split brain issue. The default and recommended number is three.
+
+http://docs.aws.amazon.com/elasticsearch-service/latest/developerguide/es-createupdatedomains.html#es-createdomains-configure-cluster
