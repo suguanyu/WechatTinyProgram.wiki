@@ -20,9 +20,9 @@ ZD5xMsOZ8y0U4aH+Dy7yjCNN54/Xlbvt++cgur02z2y0qkRXRkaxtxA+E3SDSOVlbuKL4r8gi90=
 </Error>
 ```
 
-#Solution for PHP:
+# Solution for PHP:
 
-##Solution 1
+## Solution 1
 In PHP this did it for me (assuming the filename is UTF8 encoded):
 ```
 header('Content-Disposition: attachment;'
@@ -33,7 +33,7 @@ Tested against IE8-11, Firefox and Chrome.
 If the browser can interpret filename*=utf-8 it will use the UTF8 version of the filename, else it will use the decoded filename. If your filename contains characters that can't be represented in ISO-8859-1 you might want to consider using iconv instead.
 
 
-##Solution 2
+## Solution 2
 I ended up with the following code in my "download.php" script (based on this blogpost and these test cases).
 
 $il1_filename = utf8_decode($filename);
