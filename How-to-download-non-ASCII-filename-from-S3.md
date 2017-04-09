@@ -1,4 +1,6 @@
-http://stackoverflow.com/questions/93551/how-to-encode-the-filename-parameter-of-content-disposition-header-in-http/29459051#29459051
+Ref: http://stackoverflow.com/questions/93551/how-to-encode-the-filename-parameter-of-content-disposition-header-in-http/29459051#29459051
+Ref:
+https://forums.aws.amazon.com/message.jspa?messageID=410130
 
 When use primary method to download a S3 file with non-ASCII key, I meet the error message
 
